@@ -1,3 +1,4 @@
+<!-- BlairByteWorks GitHub Profile README -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=650&size=30&pause=1000&color=10B981&center=true&vCenter=true&width=1000&lines=Hey%2C+I%E2%80%99m+Blair+Okwaro+%F0%9F%91%8B;Full-Stack+%26+Security-Focused+Developer+%F0%9F%92%BB;Building+trusted+civic%2C+fintech+%26+AI+systems+%F0%9F%8C%8D" alt="Animated introduction text: Hey, I’m Blair Okwaro 👋, Full-Stack & Security-Focused Developer 💻, Building trusted civic, fintech & AI systems 🌍" />
 </p>
