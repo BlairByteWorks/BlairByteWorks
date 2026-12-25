@@ -52,9 +52,9 @@ I care about **secure, privacy-first software** solving real-world problems acro
 **From-scratch Python RSA cryptography library, CLI & benchmark suite.** Implements RFC 8017 RSAES-OAEP and RSASSA-PSS (SHA-256), Garner's CRT decryption (~3× speedup), hybrid RSA-OAEP + AES-256-GCM encryption, and 45 automated `pytest` tests.
 <br/>`Python` `RSA-OAEP` `RSA-PSS` `AES-256-GCM` `Garner CRT` `pytest`
 
-### 🎓 [USIU First-Year Companion](https://github.com/BlairByteWorks/usiu-first-year-companion)
-**Orientation & campus budgeting microsite for USIU-Africa first-year commuter students.** Estimates Thika Road commute and campus snack expenses with personalized tips and a day/night theme toggle.
-<br/>`JavaScript` `HTML5` `CSS3` `Docker`
+### 🎓 [EduSphere](https://github.com/BlairByteWorks/edusphere-campus-platform)
+**Full-stack smart university management & campus platform (Savannah Valley University).** Features role-segregated University Registrar, Finance Director, ICT, Faculty, and Student portals, confidential 4.0 GPA & quality-points compilation, KES fee verification, and zero-dependency signed PDF & styled Excel (`.xlsx`) generation.
+<br/>`JavaScript` `Node.js` `Express` `Firebase` `Firestore` `PDF 1.4` `XLSX` `Docker`
 
 ---
 
