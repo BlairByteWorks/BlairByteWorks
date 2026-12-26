@@ -9,7 +9,7 @@
 
 Computer Science student at **USIU-Africa** 🇰🇪, building full-stack web apps, desktop fintech systems, and cryptographic tools.
 <br/>
-I care about **secure, privacy-first software** solving real-world problems across Kenya and Africa.
+I care about **secure, privacy-first software** solving real-world problems in Kenya and around the world.
 
 <br/>
 
